@@ -1,5 +1,5 @@
 /**
- * @Team : Coded by legions team
+ * @Team : Coded by Aceys team
  * @DiscordTag : L3G3ND#2444
  * @ShopLink : DONT SKID
  * @Discripition : "To Redeem all 3 month nitro links founded in links.txt and apply them to tokens.txt using cards from cards.txt"
